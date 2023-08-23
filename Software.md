@@ -10,7 +10,7 @@ Mail backup X software is a certified tool that works on mac and windows. This t
 
 This tool is designed professionally to be a definitive solution which streamlines the whole process of email backup and recovery. You can be a total beginner and still use this tool to backup and restore all major services without fail. If you are not sure about this tool, you can get started with its free demo version. 
 
-Its free trial can be checked out right here - [www.mailbackupx.com/download-mailbackupx/](http://www.mailbackupx.com/download-mailbackupx/)
+Its free trial can be checked out right here
 
 # What makes it different compared to other tools? 
 
